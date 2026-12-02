@@ -9,7 +9,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/profile-graphics.yml"]
+    paths:
+      - ".github/workflows/profile-graphics.yml"
+      - ".github/scripts/snake.py"
 
 permissions: {}
 
@@ -18,12 +20,20 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  # Third-party actions run here, with a read-only token.
+  # Everything that builds the images runs here, with a read-only token.
   generate:
     runs-on: ubuntu-latest
     permissions:
       contents: read
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+
       - name: Generate activity graph
         uses: maurodesouza/github-readme-activity-graph-action@6411849745757299611a795fef822a31ca8d1d02 # v1.0.0
         with:
@@ -33,16 +43,16 @@ jobs:
           token: ${{ github.token }}
 
       - name: Generate contribution snake
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          pip install --quiet pillow==12.2.0
+          python .github/scripts/snake.py "$GITHUB_REPOSITORY_OWNER" dist/snake.gif
 
       - name: Check both files exist
         run: |
           test -s dist/activity-graph.svg
-          test -s dist/github-contribution-grid-snake-dark.svg
+          test -s dist/snake.gif
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
