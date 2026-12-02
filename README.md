@@ -6,7 +6,7 @@
 <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=30&center=true&vCenter=true&width=650&height=70&duration=3500&pause=900&lines=Hey%2C+I'm+Deepak+%F0%9F%91%8B;AI+%2B+Code+%2B+Curiosity;Building+ideas%2C+one+experiment+at+a+time;Still+learning.+Still+shipping." alt="Hey, I'm Deepak"/>
 </h1>
 
-<h3 align="center">AI/ML Student • Full-Stack Developer • Python • Builder</h3>
+<h3 align="center">AI/ML Student • Full-Stack Developer  • Builder</h3>
 
 <br>
 
