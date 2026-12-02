@@ -12,7 +12,7 @@
 
 <img src="https://img.shields.io/badge/AI%20%26%20ML-%E2%9A%A1-0D1117?style=for-the-badge" alt="AI & ML"/>
 <img src="https://img.shields.io/badge/FULL--STACK-%F0%9F%92%BB-0D1117?style=for-the-badge" alt="Full-Stack"/>
-<img src="https://img.shields.io/badge/PYTHON-%F0%9F%90%8D-0D1117?style=for-the-badge" alt="Python"/>
+
 <img src="https://img.shields.io/badge/BUILDING-%F0%9F%9A%80-0D1117?style=for-the-badge" alt="Building"/>
 
 <br><br>
