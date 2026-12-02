@@ -1,18 +1,167 @@
-# 💫 About Me:
-# Hi, I'm Deepak Kumar 👋<br><br>🎓 3rd Year BE Student – AI & ML @ BMS Institute of Technology, Bengaluru<br>💻 Full-Stack Developer | MERN Stack | Python<br>🚀 Building real-world projects and deploying them live
+<div align="center">
 
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt=""/>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/deepak-kumar-65a192340?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:krd04197@gmail.com) 
+<h1 align="center">
+<img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=30&center=true&vCenter=true&width=650&height=70&duration=3500&pause=900&lines=Hey%2C+I'm+Deepak+%F0%9F%91%8B;AI+%2B+Code+%2B+Curiosity;Building+ideas%2C+one+experiment+at+a+time;Still+learning.+Still+shipping." alt="Hey, I'm Deepak"/>
+</h1>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Dkumar8264&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Dkumar8264&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Dkumar8264&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<h3 align="center">AI/ML Student • Full-Stack Developer • Python • Builder</h3>
+
+<br>
+
+<img src="https://img.shields.io/badge/AI%20%26%20ML-%E2%9A%A1-0D1117?style=for-the-badge" alt="AI & ML"/>
+<img src="https://img.shields.io/badge/FULL--STACK-%F0%9F%92%BB-0D1117?style=for-the-badge" alt="Full-Stack"/>
+<img src="https://img.shields.io/badge/PYTHON-%F0%9F%90%8D-0D1117?style=for-the-badge" alt="Python"/>
+<img src="https://img.shields.io/badge/BUILDING-%F0%9F%9A%80-0D1117?style=for-the-badge" alt="Building"/>
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/deepak-kumar-65a192340"><img src="https://img.shields.io/badge/LINKEDIN-%E2%86%92-00D4AA?style=for-the-badge&labelColor=0D1117" alt="LinkedIn"/></a>
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Dkumar8264&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&center=true&vCenter=true&width=700&height=45&duration=2500&pause=700&lines=Curious+mind+%E2%86%92+AI+%E2%86%92+experiments+%E2%86%92+projects;Learning+by+building+%F0%9F%A7%A0;Making+machines+do+more+than+just+run+code." alt="Curious mind, AI, experiments, projects"/>
+
+</div>
+
+<br>
+
+<h2 align="center">🧠 A little about me</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/🎓_3rd_Year_BE-0D1117?style=for-the-badge" alt="3rd Year BE"/>
+<img src="https://img.shields.io/badge/🤖_AI_%26_ML_%40_BMSIT-0D1117?style=for-the-badge" alt="AI & ML at BMSIT"/>
+<img src="https://img.shields.io/badge/📍_Bengaluru-0D1117?style=for-the-badge" alt="Bengaluru"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/🐍_Python-0D1117?style=for-the-badge" alt="Python"/>
+<img src="https://img.shields.io/badge/🗃️_Data_%26_SQL-0D1117?style=for-the-badge" alt="Data & SQL"/>
+<img src="https://img.shields.io/badge/👁️_Computer_Vision-0D1117?style=for-the-badge" alt="Computer Vision"/>
+<img src="https://img.shields.io/badge/💻_Full--Stack_Web-0D1117?style=for-the-badge" alt="Full-Stack Web"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/💡_Build-0D1117?style=for-the-badge" alt="Build"/>
+<img src="https://img.shields.io/badge/🧪_Experiment-0D1117?style=for-the-badge" alt="Experiment"/>
+<img src="https://img.shields.io/badge/🔧_Break_%26_Debug-0D1117?style=for-the-badge" alt="Break & Debug"/>
+<img src="https://img.shields.io/badge/🚀_Repeat-0D1117?style=for-the-badge" alt="Repeat"/>
+
+</div>
+
+---
+
+<h2 align="center">🚀 Featured</h2>
+
+<div align="center">
+
+<a href="https://github.com/stackNova7/UPTIME_AND_LOGMONITORING"><img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=110&section=header&text=UPTIME%20MONITOR&fontSize=44&fontColor=00D4AA&animation=fadeIn" alt="Uptime & Log Monitor"/></a>
+
+<br>
+
+<h3>Self-hosted Uptime & Log Monitoring</h3>
+
+<img src="https://img.shields.io/badge/TypeScript-00D4AA?style=flat-square" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Next.js-00D4AA?style=flat-square" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Fastify-00D4AA?style=flat-square" alt="Fastify"/>
+<img src="https://img.shields.io/badge/TimescaleDB-00D4AA?style=flat-square" alt="TimescaleDB"/>
+<img src="https://img.shields.io/badge/Redis-00D4AA?style=flat-square" alt="Redis"/>
+
+<br><br>
+
+<em>Checks sites on a schedule, opens an incident when one stays down, and keeps the logs right beside it.</em>
+
+<br><br>
+
+<a href="https://github.com/stackNova7/UPTIME_AND_LOGMONITORING"><img src="https://img.shields.io/badge/EXPLORE_MONITOR-%E2%86%92-0D1117?style=for-the-badge" alt="Explore Uptime & Log Monitor"/></a>
+
+<br><br>
+
+<a href="https://github.com/stackNova7/plant-leaf-disease-classification"><img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=110&section=header&text=PLANT%20LEAF%20DISEASE&fontSize=44&fontColor=00D4AA&animation=fadeIn" alt="Plant Leaf Disease Classification"/></a>
+
+<br>
+
+<h3>Healthy or Diseased, from a Single Leaf Photo</h3>
+
+<img src="https://img.shields.io/badge/Python-00D4AA?style=flat-square" alt="Python"/>
+<img src="https://img.shields.io/badge/scikit--learn-00D4AA?style=flat-square" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/OpenCV-00D4AA?style=flat-square" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/ML-00D4AA?style=flat-square" alt="Machine Learning"/>
+
+<br><br>
+
+<em>Team case study: KNN, SVM and Random Forest compared. The best, an SVM, reached 99.45% accuracy on 4,558 test images.</em>
+
+<br><br>
+
+<a href="https://github.com/stackNova7/plant-leaf-disease-classification"><img src="https://img.shields.io/badge/EXPLORE_PLANT_LEAF-%E2%86%92-0D1117?style=for-the-badge" alt="Explore Plant Leaf Disease Classification"/></a>
+
+</div>
+
+---
+
+<h2 align="center">🛠️ Languages & Tools</h2>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,html,react,nextjs,tailwind,nodejs,express,fastapi,sklearn,mongodb,mysql,postgres,redis,docker,git,github,vscode&theme=dark&perline=10" alt="Python, C++, JavaScript, TypeScript, HTML, React, Next.js, Tailwind, Node.js, Express, FastAPI, scikit-learn, MongoDB, MySQL, PostgreSQL, Redis, Docker, Git, GitHub, VS Code"/>
+
+</div>
+
+<br>
+
+<h2 align="center">📊 Github Statistics</h2>
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=stackNova7&theme=github_dark" width="90%" alt="Deepak's GitHub Profile Summary"/>
+
+</div>
+
+<br>
+
+<h3 align="center">🔥 Contribution Streak</h3>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=stackNova7&theme=react&hide_border=true&background=0D1117&stroke=00D4AA&ring=00D4AA&fire=FFD700&currStreakLabel=00D4AA" alt="Deepak's GitHub Streak"/>
+
+</div>
+
+<br>
+
+<h3 align="center">📈 Activity Graph</h3>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/stackNova7/stackNova7/output/activity-graph.svg" alt="Deepak's GitHub Activity Graph"/>
+
+</div>
+
+<br>
+
+<h3 align="center">🐍 Contribution Snake</h3>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/stackNova7/stackNova7/output/github-contribution-grid-snake-dark.svg" alt="Deepak's GitHub Contribution Snake"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=stackNova7&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="Profile views"/>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&center=true&vCenter=true&width=550&height=35&duration=3000&pause=1000&lines=Thanks+for+stopping+by+%E2%9C%A8;Now+go+build+something+cool." alt="Thanks for stopping by"/>
+
+</div>
