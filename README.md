@@ -83,24 +83,25 @@
 
 <br><br>
 
-<a href="https://github.com/stackNova7/plant-leaf-disease-classification"><img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=110&section=header&text=PLANT%20LEAF%20DISEASE&fontSize=44&fontColor=00D4AA&animation=fadeIn" alt="Plant Leaf Disease Classification"/></a>
+<a href="https://github.com/stackNova7/Teamflow"><img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=110&section=header&text=TEAMFLOW&fontSize=44&fontColor=00D4AA&animation=fadeIn" alt="TeamFlow"/></a>
 
 <br>
 
-<h3>Healthy or Diseased, from a Single Leaf Photo</h3>
+<h3>Project Management for Teams</h3>
 
-<img src="https://img.shields.io/badge/Python-00D4AA?style=flat-square" alt="Python"/>
-<img src="https://img.shields.io/badge/scikit--learn-00D4AA?style=flat-square" alt="scikit-learn"/>
-<img src="https://img.shields.io/badge/OpenCV-00D4AA?style=flat-square" alt="OpenCV"/>
-<img src="https://img.shields.io/badge/ML-00D4AA?style=flat-square" alt="Machine Learning"/>
-
-<br><br>
-
-<em>Team case study: KNN, SVM and Random Forest compared. The best, an SVM, reached 99.45% accuracy on 4,558 test images.</em>
+<img src="https://img.shields.io/badge/React-00D4AA?style=flat-square" alt="React"/>
+<img src="https://img.shields.io/badge/Node.js-00D4AA?style=flat-square" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-00D4AA?style=flat-square" alt="Express"/>
+<img src="https://img.shields.io/badge/MongoDB-00D4AA?style=flat-square" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/Firebase-00D4AA?style=flat-square" alt="Firebase"/>
 
 <br><br>
 
-<a href="https://github.com/stackNova7/plant-leaf-disease-classification"><img src="https://img.shields.io/badge/EXPLORE_PLANT_LEAF-%E2%86%92-0D1117?style=for-the-badge" alt="Explore Plant Leaf Disease Classification"/></a>
+<em>Projects, tasks and teammates in one place, with roles, email invites and comments.</em>
+
+<br><br>
+
+<a href="https://github.com/stackNova7/Teamflow"><img src="https://img.shields.io/badge/EXPLORE_TEAMFLOW-%E2%86%92-0D1117?style=for-the-badge" alt="Explore TeamFlow"/></a>
 
 </div>
 
