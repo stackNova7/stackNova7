@@ -151,7 +151,9 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/stackNova7/stackNova7/output/github-contribution-grid-snake-dark.svg" alt="Deepak's GitHub Contribution Snake"/>
+<img src="animation/snake.gif" width="90%" alt="Contribution snake animation by solomspd"/>
+
+<sub>Animation by <a href="https://github.com/solomspd/contribution-cal-snake">solomspd</a> (GPL-3.0)</sub>
 
 </div>
 
