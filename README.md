@@ -43,7 +43,7 @@
 
 <img src="https://img.shields.io/badge/🐍_Python-0D1117?style=for-the-badge" alt="Python"/>
 <img src="https://img.shields.io/badge/🗃️_Data_%26_SQL-0D1117?style=for-the-badge" alt="Data & SQL"/>
-<img src="https://img.shields.io/badge/👁️_Computer_Vision-0D1117?style=for-the-badge" alt="Computer Vision"/>
+
 <img src="https://img.shields.io/badge/💻_Full--Stack_Web-0D1117?style=for-the-badge" alt="Full-Stack Web"/>
 
 <br><br>
