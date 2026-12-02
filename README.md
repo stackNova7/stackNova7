@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt=""/>
+<img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" width="640" alt="Illustration of a developer working at a desk"/>
 
 <h1 align="center">
 <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=30&center=true&vCenter=true&width=650&height=70&duration=3500&pause=900&lines=Hey%2C+I'm+Deepak+%F0%9F%91%8B;AI+%2B+Code+%2B+Curiosity;Building+ideas%2C+one+experiment+at+a+time;Still+learning.+Still+shipping." alt="Hey, I'm Deepak"/>
